@@ -9,4 +9,7 @@ ServerSync Bungeecord is installed on your Bungeecord hub and allows you to sync
 ##Plugin Information
 * [Commands] (https://github.com/austinpilz/ServerSync-Bungecord/wiki/Commands)
 * [Permissions] (https://github.com/austinpilz/ServerSync-Bungecord/wiki/Permissions)
+
+##Plugin Links
+* [ServerSync Bungeecord Spigot Page] (http://serversyncbungeecord.austinpilz.com)
 * [ServerSync Bukkit/Spigot] (http://serversync.austinpilz.com)
